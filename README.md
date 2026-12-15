@@ -11,7 +11,7 @@ Frontier coding agents rely on recurring commercial API subscriptions, while run
 2. **Disk quotas** (`/kaggle/working` caps out quickly on multi-shard GGUF weights).
 3. **Short context windows** that truncate multi-file codebases and long tool-call chains.
 
-This pipeline solves all three constraints at **\$0 API cost**, sustaining **30–40 tokens/sec** with a full **262,144-token (256K)** context window.
+This pipeline solves all three constraints at **\$0 API cost**, sustaining **35–55 tokens/sec** with a full **262,144-token (256K)** context window.
 
 ---
 
