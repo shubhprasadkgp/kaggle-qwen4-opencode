@@ -1,0 +1,30 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "provider": {
+    "kaggle-llama": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "Kaggle Llama.cpp",
+      "options": {
+        "baseURL": "https://YOUR-NGROK-URL.ngrok-free.dev/v1",
+        "apiKey": "no-key",
+        "setCacheKey": true,
+        "headers": {
+          "ngrok-skip-browser-warning": "true"
+        }
+      },
+      "models": {
+        "qwen4-35b-a3b": {
+          "name": "Qwen 4 35B-A3B",
+          "limit": {
+            "context": 262144,
+            "output": 65536
+          },
+          "options": {
+            "reasoning_effort": "low"
+          }
+        }
+      }
+    }
+  },
+  "model": "kaggle-llama/qwen4-35b-a3b"
+}
