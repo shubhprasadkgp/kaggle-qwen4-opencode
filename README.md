@@ -44,7 +44,7 @@ This pipeline solves all three constraints at **\$0 API cost**, sustaining **30�
 | :--- | :--- |
 | **Model** | `unsloth/Qwen4-35B-A3B-GGUF` (`UD-Q3_K_XL`) |
 | **Hardware** | 2× NVIDIA T4 (30 GB total VRAM) + Kaggle System RAM |
-| **Generation Speed** | ~30–40 tokens/sec |
+| **Generation Speed** | ~35–55 tokens/sec |
 | **Context Window** | 262,144 tokens (256K) |
 | **Operating Cost** | \$0 (Kaggle free GPU quota + ngrok free tier) |
 
