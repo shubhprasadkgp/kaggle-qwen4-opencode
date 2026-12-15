@@ -1,0 +1,14 @@
+# Secrets & local configs
+.env
+*.env
+opencode.json
+
+# Jupyter / Python cache
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# OS & editor files
+Thumbs.db
+.DS_Store
+.vscode/
